@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduClass Admin - Thời khóa biểu</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-layout">
+      <aside class="sidebar">
+        <div class="logo">
+          <span class="logo-icon">🎓</span>
+          <span class="logo-text">EduClass Admin</span>
+        </div>
+
+        <nav>
+          <ul class="menu-list">
+            <li class="menu-item active"><span>◻</span> Tổng quan</li>
+            <li class="menu-item"><span>☷</span> Quản lý Tài khoản</li>
+            <li class="menu-item"><span>👨‍🏫</span> Quản lý Lớp & Hạnh kiểm</li>
+            <li class="menu-item"><span>🧪</span> Điểm danh</li>
+            <li class="menu-item"><span>📗</span> Sổ nhập điểm</li>
+            <li class="menu-item"><span>⚠</span> Ghi nhận Vi phạm</li>
+            <li class="menu-item"><span>🧾</span> Sổ điểm chi tiết (vnEdu)</li>
+            <li class="menu-item"><span>📥</span> Phân phối chương trình</li>
+            <li class="menu-item"><span>🗓</span> Nhật ký công việc</li>
+          </ul>
+        </nav>
+
+        <div class="user-card">
+          <div class="avatar">AD</div>
+          <div>
+            <div class="name">Admin</div>
+            <div class="role">ADMIN</div>
+          </div>
+        </div>
+
+        <button class="logout">Thoát hệ thống</button>
+      </aside>
+
+      <main class="content">
+        <header class="top-bar">
+          <h1>THỜI KHÓA BIỂU</h1>
+          <button class="year-btn">Năm học 2025-2026</button>
+        </header>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2>📘 LỊCH GIẢNG DẠY HỆ THỐNG</h2>
+            <label for="week">Chọn tuần:</label>
+            <select id="week">
+              <option>Tuần 22</option>
+              <option>Tuần 23</option>
+              <option>Tuần 24</option>
+            </select>
+            <button class="save-btn">💾 LƯU THAY ĐỔI</button>
+          </div>
+
+          <table>
+            <thead>
+              <tr>
+                <th>BUỔI</th>
+                <th>TIẾT</th>
+                <th>GIỜ</th>
+                <th>T2</th>
+                <th>T3</th>
+                <th>T4</th>
+                <th>T5</th>
+                <th>T6</th>
+                <th>T7</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td rowspan="5" class="session">SÁNG</td>
+                <td>1</td>
+                <td>7h15-8h00</td>
+                <td></td>
+                <td></td>
+                <td>9.3</td>
+                <td>8/11</td>
+                <td>8.2</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>8h05-8h50</td>
+                <td></td>
+                <td></td>
+                <td>9.5</td>
+                <td>9.7</td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>9h25-10h10</td>
+                <td>8.8</td>
+                <td></td>
+                <td>8.9</td>
+                <td>8/13</td>
+                <td>8/14</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>10h15-11h00</td>
+                <td>8.3</td>
+                <td></td>
+                <td>8/16</td>
+                <td>9.6</td>
+                <td>9.8</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>11h05-11h50</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+
+              <tr>
+                <td rowspan="5" class="session">CHIỀU</td>
+                <td>1</td>
+                <td>13h30-14h15</td>
+                <td class="highlight">8.1QT</td>
+                <td class="highlight">8.3 QT</td>
+                <td>8/12</td>
+                <td class="highlight">8.2 QT</td>
+                <td class="highlight">8.8QT</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>14h20-15h05</td>
+                <td class="highlight">8.1QQT</td>
+                <td class="highlight">8.3 QT</td>
+                <td>8.10</td>
+                <td class="highlight">8.2 QT</td>
+                <td class="highlight">8.8QT</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>15h25-16h10</td>
+                <td class="highlight">8.6QT</td>
+                <td>8/15</td>
+                <td>8.1</td>
+                <td class="highlight">8.1 QT</td>
+                <td>8/7</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>16h15-17h00</td>
+                <td class="highlight">8.6QT</td>
+                <td>9.4</td>
+                <td></td>
+                <td class="highlight">8.1 QT</td>
+                <td></td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>17h05-17h50</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <p class="hint">💡 Mẹo: Thầy cô có thể gõ trực tiếp vào các ô và nhấn “Lưu thay đổi” để cập nhật vào Sheet.</p>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
